@@ -1,0 +1,20 @@
+name: imagen
+on:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+  packages: write
+jobs:
+  web:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v7
+      - name: Construir y publicar
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          IMAGEN=ghcr.io/${GITHUB_REPOSITORY_OWNER,,}/ctglobal-web:${GITHUB_SHA::7}
+          echo "$GH_TOKEN" | docker login ghcr.io -u "$GITHUB_ACTOR" --password-stdin
+          docker build -t "$IMAGEN" .
+          docker push "$IMAGEN"

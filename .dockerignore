@@ -1,0 +1,5 @@
+.git
+.github
+herramientas
+*.md
+docker-compose.yml

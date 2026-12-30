@@ -1,0 +1,89 @@
+/* Default Color File  */
+
+
+/* Background */
+
+.theme-btn,
+.banner-section.style-seven .banner-carousel .content-box h2:before,
+.banner-section.style-seven .owl-theme .owl-nav .owl-prev:hover::after,
+.banner-section.style-seven .owl-theme .owl-nav .owl-next:hover::after,
+.sec-title .text-decoration::before,
+.sec-title .text-decoration .left::before,
+.sec-title .text-decoration .left::after,
+.sec-title .text-decoration .right::before,
+.sec-title .text-decoration .right::after,
+.clients-home-7,
+.fact-counter .count-box,
+.news-block-one .category,
+.subscribe-home-7 .inner-box .subscribe-form .form-group button,
+.footer-style-seven .footer-bottom .social-links li a:hover,
+.mobile-menu .menu-backdrop
+
+{
+    background-color: #407d00;
+}
+
+/* Color */
+
+.header-style-six .main-menu .navigation>li.current>a,
+.header-style-six .main-menu .navigation>li>a:hover,
+.main-menu .navigation>li>ul>li>a:hover,
+.main-menu .navigation>li>ul>li>ul>li>a:hover,
+.header-top .contact-info li i,
+.header-top .social-links li a:hover,
+.header-style-seven .header-top .text i,
+.header-style-seven .header-top .text span,
+.header-style-seven .header-upper .logo-box .login-box a:hover,
+.header-style-seven .main-menu .navigation>li.current>a,
+.header-style-seven .main-menu .navigation>li>a:hover,
+.sec-title h4,
+.service-home-7 .single-item .inner-box .lower-content .text h3 a:hover,
+.service-home-7 .single-item .inner-box .lower-content .othre-box .link a:hover,
+.about-home-7 .image-box .curved-circle .char19,
+.about-home-7 .image-box .curved-circle .char20,
+.about-home-7 .content-box .inner-box h2,
+.about-home-7 .content-box .link a i,
+.about-home-7 .content-box .link a:hover,
+.chooseus-home-7 .inner-box .single-item a:hover,
+.chooseus-home-7 .inner-box .single-item a:hover i,
+.works-home-7 .single-item span,
+.works-home-7 .more-text i,
+.works-home-7 .more-text h3 a,
+.testimonial-home-7 .form-inner .more-text p span,
+.testimonial-home-7 .testimonial-content .inner-box .designation,
+.testimonial-home-7 .owl-theme .owl-nav .owl-next:hover::after,
+.testimonial-home-7 .owl-theme .owl-nav .owl-prev:hover::after,
+.news-home-7 .news-block-one .read-more-btn a:hover i,
+.news-home-7 .news-block-one .read-more-btn a:hover,
+.news-home-7 .news-block-one h4 a:hover,
+.subscribe-home-7 .inner-box .more-text,
+.footer-style-seven .footer-top .contact-widget .info li i,
+.footer-style-seven a:hover,
+.footer-style-seven .footer-top .links-widget .links-list li a:hover,
+.footer-style-seven .footer-bottom .text a
+
+
+{
+	color: #407d00;
+}
+
+/* Border Color */
+
+.main-menu .navigation>li>ul,
+.main-menu .navigation>li>ul>li>ul,
+.banner-section.style-seven .owl-theme .owl-nav .owl-prev:hover::after,
+.banner-section.style-seven .owl-theme .owl-nav .owl-next:hover::after,
+.about-home-7 .image-box .icon-box,
+.chooseus-home-7 .inner-box .single-item:hover .icon-box,
+.works-home-7 .more-text,
+.testimonial-home-7 .owl-theme .owl-nav .owl-next:hover::after,
+.testimonial-home-7 .owl-theme .owl-nav .owl-prev:hover::after,
+.news-home-7 .news-block-one .author:before
+
+{
+	border-color: #407d00;
+}
+
+.works-home-7 .single-item:hover .icon-box{
+	box-shadow: 0px 0px 0px 2px #407d00;
+}

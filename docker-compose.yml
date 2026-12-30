@@ -1,0 +1,23 @@
+name: ctglobal
+services:
+  frontend:
+    image: ghcr.io/jeaariass/ctglobal-web:${TAG}
+    container_name: ctglobal-frontend
+    labels:
+      panel.tipo: "proyecto"
+      panel.nombre: "CTGlobal"
+      panel.descripcion: "Pagina principal"
+      panel.url: "https://ctglobal.com.co"
+      panel.repo: "https://github.com/jeaariass/ctglobal-web"
+    restart: unless-stopped
+    mem_limit: 128m
+    environment:
+      TZ: America/Bogota
+    ports:
+      - "127.0.0.1:8103:80"
+    volumes:
+      - ./data/legacy:/srv/legacy:ro
+    networks: [default]
+networks:
+  default:
+    name: ctglobal_net
